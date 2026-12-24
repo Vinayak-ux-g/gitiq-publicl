@@ -32,9 +32,17 @@ Most technical recruiters open your GitHub before they open your resume. A profi
 
 Paste any GitHub username into [GitIQ](https://gitiq.gitiq.workers.dev) — for example, see a live report at [gitiq.gitiq.workers.dev/analyze/torvalds](https://gitiq.gitiq.workers.dev/analyze/torvalds).
 
+## Tech & deployment
+
+GitIQ runs on **Cloudflare Workers** (migrated from Vercel on 2026-12-17): a TypeScript worker serves a React 18 + Vite SPA, bot-prerenders crawler-facing HTML for search engines, and renders 380+ social-preview OG cards at the edge. No servers, no containers.
+
 ## Links
 
 - Website: <https://gitiq.gitiq.workers.dev>
 - Analyzer: <https://gitiq.gitiq.workers.dev/>
 - Tools: <https://gitiq.gitiq.workers.dev/tools>
 - Blog: <https://gitiq.gitiq.workers.dev/blog>
+
+## License
+
+MIT © [Vinayak Gavade](https://github.com/Vinayak-ux-g)
