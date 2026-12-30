@@ -9,8 +9,8 @@ GitIQ is a free web tool that analyzes any public GitHub profile in seconds and 
 - **Developer Score (0–100)** — rates a GitHub profile across activity, repositories, README quality, community signals, and consistency, with a per-category breakdown showing exactly where you lose points.
 - **Profile Roast** — a blunt (and fun) critique of your GitHub profile that tells you what a recruiter notices first and what they never get to.
 - **README Generator** — builds a polished GitHub profile README from your real repository data instead of a copy-pasted template.
-- **26 Free Tools** — contribution heatmap viewer, GitHub skyline viewer, streak stats, language breakdown, repository analysis, and more.
-- **Data Blog** — 50+ long-form guides on GitHub profile optimization, developer analytics, and Git workflows, all based on real data.
+- **32 Free Tools** — contribution heatmap viewer, GitHub skyline viewer, streak stats, language breakdown, repository analysis, and more.
+- **Data Blog** — 58 long-form guides on GitHub profile optimization, developer analytics, and Git workflows, all based on real data.
 
 ## Why your GitHub profile matters
 
